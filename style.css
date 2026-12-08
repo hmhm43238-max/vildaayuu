@@ -1,0 +1,291 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* BODY */
+body {
+    background: #fff7fa;
+    color: #5e3548;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(230, 150, 180, 0.12);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #e875a1;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #75465a;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e875a1;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    min-height: 430px;
+    gap: 30px;
+}
+
+.label {
+    color: #e875a1;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #e875a1;
+}
+
+.description {
+    max-width: 450px;
+    line-height: 1.8;
+    color: #8b6678;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #e875a1;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 6px 15px rgba(232, 117, 161, 0.25);
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #d85d8c;
+    transform: translateY(-3px);
+}
+
+/* HERO IMAGE */
+.hero-image {
+    text-align: center;
+}
+
+.circle {
+    width: 230px;
+    height: 230px;
+    background: #ffe0ec;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    box-shadow: 0 10px 30px rgba(232, 117, 161, 0.15);
+}
+
+.small-card {
+    background: white;
+    padding: 13px 20px;
+    border-radius: 20px;
+    margin-top: -15px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    color: #e875a1;
+    font-weight: bold;
+}
+
+/* JADWAL */
+.schedule {
+    padding: 60px 8%;
+    background: #ffffff;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-title p:last-child {
+    color: #9b7587;
+}
+
+/* KARTU JADWAL */
+.schedule-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.day-card {
+    padding: 25px 20px;
+    border-radius: 22px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid #f8dce7;
+}
+
+.day-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(232, 117, 161, 0.15);
+}
+
+.monday {
+    background: #fff0f5;
+}
+
+.tuesday {
+    background: #fff5e8;
+}
+
+.wednesday {
+    background: #f5efff;
+}
+
+.thursday {
+    background: #eaf8ff;
+}
+
+.friday {
+    background: #fff9df;
+}
+
+.day-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.day-card h3 {
+    color: #e875a1;
+    margin-bottom: 18px;
+    font-size: 21px;
+}
+
+.day-card ul {
+    list-style: none;
+}
+
+.day-card li {
+    padding: 8px;
+    margin-bottom: 7px;
+    background: white;
+    border-radius: 12px;
+    font-size: 14px;
+    color: #765467;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 10%;
+}
+
+.about-box {
+    background: #ffe6f0;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+.about-box h2 {
+    margin-bottom: 18px;
+    color: #d85d8c;
+}
+
+.about-box p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    color: #80586b;
+}
+
+/* FOOTER */
+footer {
+    background: #f8dce7;
+    text-align: center;
+    padding: 25px;
+    color: #8b526c;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+    .schedule-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 8%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .schedule-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 450px) {
+    .schedule-container {
+        grid-template-columns: 1fr;
+    }
+}
